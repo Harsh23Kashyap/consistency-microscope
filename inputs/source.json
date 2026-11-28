@@ -1,0 +1,19 @@
+{
+  "archive_sha256": "e4c24e49332ebb4c9f68fcde2ecef56fa4e48e54f80569190301f299a304f0a9",
+  "files": {
+    "sources/artifact/data/prompts/prompts_for_gemma.json": "75aa674f86e17c02cce7438680f9cd37e039286eb3fce47080cd29abaed742de",
+    "sources/artifact/data/prompts/prompts_for_llama.json": "1b267e5d8426a82e44a62320303802736359e56414a4bec030ff8cb7c4839d3e",
+    "sources/artifact/data/prompts/prompts_for_mistral.json": "98fdd22a398591697a6af295076575cf1e1054d8b72115813250e34d990489e0",
+    "sources/artifact/data/similarity_results/gemma_all_metrics.csv": "a0df714770bc260b14c40232294999278f965d83f9ed5dcacb9af41aa10a6ff4",
+    "sources/artifact/data/similarity_results/gemma_user_ratings.csv": "4ae1c8ec13ff6c6527c0c12b159981c347f16a365191ddab66ec7843b38f9851",
+    "sources/artifact/data/similarity_results/llama_all_metrics.csv": "4726727f3f81571090176be0da5e401678b29294db4bcbb0b88943c5ae7e5bbf",
+    "sources/artifact/data/similarity_results/llama_user_ratings.csv": "cb2475d98072c2626dd5929b1aa640787bcb213293b96f1e1aeabe95e7b39c1c",
+    "sources/artifact/data/similarity_results/mistral_all_metrics.csv": "5a99710d6838df1916e07c13e961ba5d110395899108da6ae1ea58d530cd05bf",
+    "sources/artifact/data/similarity_results/mistral_user_ratings.csv": "dc7d793394704075694c03c2b0963aecc1f81eca047204dcd19a0ed8be89292f",
+    "sources/artifact/data/survey_results/all_anonymized_results.csv": "ccaf026f4a088ff3fc576af726704f75aa75d984c1ea878acfd9cd7305977755"
+  },
+  "input_only": true,
+  "local_model_calls": 0,
+  "paper_reported_comparisons": 14880,
+  "survey_rows": 14841
+}

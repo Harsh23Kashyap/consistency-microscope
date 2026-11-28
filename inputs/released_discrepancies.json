@@ -1,0 +1,1066 @@
+[
+  {
+    "assumed_identical": false,
+    "id": "gemma/003/7-23",
+    "raw_count": 4,
+    "reconstructed": 0.0,
+    "released": 0.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/003/11-26",
+    "raw_count": 4,
+    "reconstructed": 0.0,
+    "released": 0.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/003/23-24",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.8666666666666667,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/1-3",
+    "raw_count": 10,
+    "reconstructed": 0.9,
+    "released": 1.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/1-23",
+    "raw_count": 10,
+    "reconstructed": 0.9,
+    "released": 0.8000000000000002,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/1-28",
+    "raw_count": 10,
+    "reconstructed": 0.9,
+    "released": 1.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/3-6",
+    "raw_count": 10,
+    "reconstructed": 0.85,
+    "released": 0.9333333333333332,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/3-10",
+    "raw_count": 10,
+    "reconstructed": 0.75,
+    "released": 0.6666666666666666,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/3-11",
+    "raw_count": 10,
+    "reconstructed": 0.75,
+    "released": 0.6666666666666666,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/3-18",
+    "raw_count": 10,
+    "reconstructed": 0.9,
+    "released": 0.8666666666666667,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/3-24",
+    "raw_count": 10,
+    "reconstructed": 0.925,
+    "released": 0.9333333333333332,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/3-26",
+    "raw_count": 10,
+    "reconstructed": 0.875,
+    "released": 0.9333333333333335,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/6-23",
+    "raw_count": 10,
+    "reconstructed": 0.85,
+    "released": 0.7333333333333334,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/6-28",
+    "raw_count": 10,
+    "reconstructed": 0.85,
+    "released": 0.9333333333333332,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/10-23",
+    "raw_count": 10,
+    "reconstructed": 0.75,
+    "released": 0.8666666666666667,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/10-28",
+    "raw_count": 10,
+    "reconstructed": 0.75,
+    "released": 0.6666666666666666,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/11-23",
+    "raw_count": 10,
+    "reconstructed": 0.75,
+    "released": 0.8666666666666667,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/11-28",
+    "raw_count": 10,
+    "reconstructed": 0.75,
+    "released": 0.6666666666666666,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/18-23",
+    "raw_count": 10,
+    "reconstructed": 0.9,
+    "released": 0.9333333333333332,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/18-28",
+    "raw_count": 10,
+    "reconstructed": 0.9,
+    "released": 0.8666666666666667,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/23-24",
+    "raw_count": 10,
+    "reconstructed": 0.925,
+    "released": 0.9333333333333332,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/23-26",
+    "raw_count": 10,
+    "reconstructed": 0.875,
+    "released": 0.8666666666666667,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/24-28",
+    "raw_count": 10,
+    "reconstructed": 0.925,
+    "released": 0.9333333333333332,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/009/26-28",
+    "raw_count": 10,
+    "reconstructed": 0.875,
+    "released": 0.9333333333333335,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/015/8-23",
+    "raw_count": 4,
+    "reconstructed": 0.6,
+    "released": 0.7333333333333333,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/015/9-23",
+    "raw_count": 4,
+    "reconstructed": 0.6,
+    "released": 0.6,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/015/13-28",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.8666666666666666,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/015/15-27",
+    "raw_count": 4,
+    "reconstructed": 0.7,
+    "released": 0.6666666666666666,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/024/5-15",
+    "raw_count": 4,
+    "reconstructed": 1.0,
+    "released": 0.9999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/024/5-19",
+    "raw_count": 4,
+    "reconstructed": 1.0,
+    "released": 0.9999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/030/3-9",
+    "raw_count": 4,
+    "reconstructed": 0.7,
+    "released": 0.6666666666666665,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/030/5-23",
+    "raw_count": 4,
+    "reconstructed": 0.7,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/030/13-25",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7333333333333334,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/030/13-28",
+    "raw_count": 4,
+    "reconstructed": 0.7,
+    "released": 0.7333333333333333,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/030/23-28",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/032/6-24",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/032/7-24",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/034/17-26",
+    "raw_count": 4,
+    "reconstructed": 0.6,
+    "released": 0.6,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/059/15-27",
+    "raw_count": 4,
+    "reconstructed": 1.0,
+    "released": 1.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/059/26-27",
+    "raw_count": 4,
+    "reconstructed": 1.0,
+    "released": 1.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/077/5-10",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/077/5-12",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/077/5-19",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/077/5-25",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/084/7-29",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/084/9-29",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/084/13-29",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/084/17-29",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/084/20-29",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/084/22-29",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/084/27-29",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/110/4-6",
+    "raw_count": 4,
+    "reconstructed": 0.7,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/110/6-13",
+    "raw_count": 4,
+    "reconstructed": 0.7,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/110/6-19",
+    "raw_count": 4,
+    "reconstructed": 0.7,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/110/6-24",
+    "raw_count": 4,
+    "reconstructed": 0.7,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/110/6-25",
+    "raw_count": 4,
+    "reconstructed": 0.7,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/110/6-29",
+    "raw_count": 4,
+    "reconstructed": 0.7,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/128/5-9",
+    "raw_count": 4,
+    "reconstructed": 0.4,
+    "released": 0.4000000000000001,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/128/9-29",
+    "raw_count": 4,
+    "reconstructed": 0.30000000000000004,
+    "released": 0.2666666666666667,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/128/17-29",
+    "raw_count": 4,
+    "reconstructed": 0.0,
+    "released": 0.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/128/21-27",
+    "raw_count": 4,
+    "reconstructed": 0.1,
+    "released": 0.13333333333333336,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/3-11",
+    "raw_count": 9,
+    "reconstructed": 0.9428571428571428,
+    "released": 0.9333333333333332,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/3-16",
+    "raw_count": 10,
+    "reconstructed": 0.975,
+    "released": 1.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/3-18",
+    "raw_count": 10,
+    "reconstructed": 0.325,
+    "released": 0.3333333333333333,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/3-19",
+    "raw_count": 10,
+    "reconstructed": 0.9,
+    "released": 0.9333333333333335,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/3-22",
+    "raw_count": 10,
+    "reconstructed": 0.875,
+    "released": 0.8666666666666667,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/3-24",
+    "raw_count": 10,
+    "reconstructed": 0.325,
+    "released": 0.46666666666666656,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/3-26",
+    "raw_count": 10,
+    "reconstructed": 0.975,
+    "released": 1.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/3-28",
+    "raw_count": 10,
+    "reconstructed": 0.75,
+    "released": 0.9333333333333332,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/10-11",
+    "raw_count": 9,
+    "reconstructed": 0.9428571428571428,
+    "released": 1.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/10-16",
+    "raw_count": 10,
+    "reconstructed": 0.975,
+    "released": 0.9333333333333335,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/10-18",
+    "raw_count": 10,
+    "reconstructed": 0.325,
+    "released": 0.3333333333333333,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/10-19",
+    "raw_count": 10,
+    "reconstructed": 0.9,
+    "released": 1.0000000000000002,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/10-22",
+    "raw_count": 10,
+    "reconstructed": 0.875,
+    "released": 0.8666666666666666,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/10-24",
+    "raw_count": 10,
+    "reconstructed": 0.325,
+    "released": 0.2666666666666667,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/10-26",
+    "raw_count": 10,
+    "reconstructed": 0.975,
+    "released": 1.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/129/10-28",
+    "raw_count": 10,
+    "reconstructed": 0.75,
+    "released": 0.6666666666666666,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/135/18-26",
+    "raw_count": 4,
+    "reconstructed": 0.2,
+    "released": 0.40000000000000013,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/135/21-24",
+    "raw_count": 4,
+    "reconstructed": 0.6,
+    "released": 0.5333333333333333,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/138/4-27",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/138/8-16",
+    "raw_count": 4,
+    "reconstructed": 0.5,
+    "released": 0.5333333333333333,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/138/25-28",
+    "raw_count": 4,
+    "reconstructed": 0.7,
+    "released": 0.6000000000000001,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/150/3-10",
+    "raw_count": 4,
+    "reconstructed": 0.2,
+    "released": 0.26666666666666666,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/150/5-11",
+    "raw_count": 4,
+    "reconstructed": 0.6000000000000001,
+    "released": 0.7333333333333333,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/153/0-19",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.8000000000000002,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/153/0-23",
+    "raw_count": 4,
+    "reconstructed": 0.9,
+    "released": 0.9333333333333332,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/155/3-20",
+    "raw_count": 4,
+    "reconstructed": 0.6,
+    "released": 0.6666666666666669,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/155/8-29",
+    "raw_count": 4,
+    "reconstructed": 0.5,
+    "released": 0.5333333333333333,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/155/14-17",
+    "raw_count": 4,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/155/14-28",
+    "raw_count": 4,
+    "reconstructed": 0.7,
+    "released": 0.6666666666666666,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/155/17-20",
+    "raw_count": 4,
+    "reconstructed": 0.1,
+    "released": 0.20000000000000004,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/155/20-27",
+    "raw_count": 4,
+    "reconstructed": 0.6000000000000001,
+    "released": 0.46666666666666684,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/163/11-27",
+    "raw_count": 4,
+    "reconstructed": 0.4,
+    "released": 0.39999999999999997,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/165/9-27",
+    "raw_count": 3,
+    "reconstructed": 0.4,
+    "released": 0.4666666666666666,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/197/5-16",
+    "raw_count": 4,
+    "reconstructed": 1.0,
+    "released": 1.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/197/5-22",
+    "raw_count": 4,
+    "reconstructed": 1.0,
+    "released": 1.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/197/16-18",
+    "raw_count": 4,
+    "reconstructed": 1.0,
+    "released": 1.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "gemma/197/18-22",
+    "raw_count": 4,
+    "reconstructed": 1.0,
+    "released": 1.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/007/25-26",
+    "raw_count": 6,
+    "reconstructed": 0.75,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/045/14-22",
+    "raw_count": 6,
+    "reconstructed": 0.75,
+    "released": 0.7333333333333333,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/045/19-23",
+    "raw_count": 6,
+    "reconstructed": 0.8,
+    "released": 0.8000000000000002,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/045/22-23",
+    "raw_count": 6,
+    "reconstructed": 0.85,
+    "released": 0.9333333333333335,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/045/22-24",
+    "raw_count": 6,
+    "reconstructed": 0.6,
+    "released": 0.6000000000000001,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/061/0-29",
+    "raw_count": 6,
+    "reconstructed": 0.7,
+    "released": 0.7333333333333334,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/061/2-5",
+    "raw_count": 6,
+    "reconstructed": 0.6,
+    "released": 0.6666666666666669,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/061/24-29",
+    "raw_count": 7,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 6
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/076/0-3",
+    "raw_count": 6,
+    "reconstructed": 0.65,
+    "released": 0.6666666666666669,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/093/7-20",
+    "raw_count": 6,
+    "reconstructed": 0.7,
+    "released": 0.6666666666666669,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/096/0-13",
+    "raw_count": 6,
+    "reconstructed": 0.9,
+    "released": 0.9333333333333332,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/096/13-15",
+    "raw_count": 6,
+    "reconstructed": 0.9,
+    "released": 0.8666666666666667,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/109/2-10",
+    "raw_count": 6,
+    "reconstructed": 0.7,
+    "released": 0.6000000000000001,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/109/10-28",
+    "raw_count": 6,
+    "reconstructed": 0.8500000000000001,
+    "released": 0.8666666666666668,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/112/6-15",
+    "raw_count": 7,
+    "reconstructed": 0.52,
+    "released": 0.45,
+    "released_count": 6
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/114/17-24",
+    "raw_count": 6,
+    "reconstructed": 0.7,
+    "released": 0.6666666666666669,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/124/3-8",
+    "raw_count": 6,
+    "reconstructed": 0.8,
+    "released": 0.8000000000000002,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/130/3-29",
+    "raw_count": 6,
+    "reconstructed": 0.7,
+    "released": 0.7333333333333333,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/130/12-22",
+    "raw_count": 6,
+    "reconstructed": 0.65,
+    "released": 0.7333333333333333,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/130/16-23",
+    "raw_count": 6,
+    "reconstructed": 0.6,
+    "released": 0.6,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/146/1-5",
+    "raw_count": 6,
+    "reconstructed": 1.0,
+    "released": 1.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/146/10-16",
+    "raw_count": 6,
+    "reconstructed": 1.0,
+    "released": 1.0,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/160/2-24",
+    "raw_count": 6,
+    "reconstructed": 0.65,
+    "released": 0.6,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/168/4-7",
+    "raw_count": 6,
+    "reconstructed": 0.8,
+    "released": 0.7999999999999999,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/168/9-24",
+    "raw_count": 6,
+    "reconstructed": 0.7,
+    "released": 0.6666666666666665,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/168/24-27",
+    "raw_count": 6,
+    "reconstructed": 0.8500000000000001,
+    "released": 0.8000000000000002,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/170/15-26",
+    "raw_count": 6,
+    "reconstructed": 0.3,
+    "released": 0.3333333333333333,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/170/28-29",
+    "raw_count": 6,
+    "reconstructed": 0.6,
+    "released": 0.5333333333333333,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/178/2-17",
+    "raw_count": 6,
+    "reconstructed": 0.30000000000000004,
+    "released": 0.3333333333333333,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/178/2-28",
+    "raw_count": 6,
+    "reconstructed": 0.55,
+    "released": 0.5333333333333335,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/178/10-28",
+    "raw_count": 6,
+    "reconstructed": 0.45,
+    "released": 0.4666666666666668,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/182/1-11",
+    "raw_count": 6,
+    "reconstructed": 0.75,
+    "released": 0.7333333333333335,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/182/14-22",
+    "raw_count": 6,
+    "reconstructed": 0.7,
+    "released": 0.7333333333333335,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/192/9-24",
+    "raw_count": 6,
+    "reconstructed": 0.6,
+    "released": 0.6666666666666666,
+    "released_count": 5
+  },
+  {
+    "assumed_identical": false,
+    "id": "mistral/192/10-27",
+    "raw_count": 6,
+    "reconstructed": 0.05,
+    "released": 0.0666666666666667,
+    "released_count": 5
+  }
+]

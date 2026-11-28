@@ -1,0 +1,26 @@
+{
+  "cell_guard": 0.02,
+  "decision_boundary_margin": 1e-09,
+  "dispersion_offset": 0.0025,
+  "fit_atol": 1e-09,
+  "fit_rtol": 1e-09,
+  "fit_tasks": 80,
+  "folds": 10,
+  "groups": 100,
+  "methods": [
+    "dispersion_ridge",
+    "raw_use",
+    "training_mean",
+    "cell_mean",
+    "affine_use",
+    "isotonic_use",
+    "uniform_ridge",
+    "count_ridge"
+  ],
+  "minimum_gain": 0.01,
+  "predictions": 8000,
+  "responses": 1000,
+  "ridge_penalty": 1.0,
+  "weight_max": 100.0,
+  "weight_min": 1.0
+}
