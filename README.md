@@ -1,5 +1,7 @@
 # Consistency Microscope
 
+[Open the interactive study](https://harsh23kashyap.github.io/consistency-microscope/) · [Verification record](QUALITY.md)
+
 A reconstruction and calibration study of released LLM consistency judgments, following Wu, Lin, Akgul and Bauer’s EMNLP 2025 paper. The proposed dispersion weighting misses its prospectively fixed improvement target.
 
 Ten grouped folds produce 8,000 held-out predictions from 1,000 response summaries. Proposal MAE is 0.07705529, versus 0.07786950 for ordinary ridge, the strongest of seven controls. Gain is 0.00081421; the paired 95% interval is [−0.00115462, 0.00234122]. The fixed target was 0.01 with a positive interval. All six cell guardrails pass, but the primary criterion fails.
