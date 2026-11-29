@@ -7,3 +7,7 @@ sources/
 analysis/
 website/qa/
 RUN.lock
+website/dist/
+PROTOCOL_DRAFT.md
+FEASIBILITY.md
+history/

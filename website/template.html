@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="A measured calibration study of released LLM consistency judgments: eight rules, held-out prompt groups, a response graph and a training-only calculator."
+    />
+    <meta name="theme-color" content="#edf1f3" />
+    <title>Consistency Microscope</title>
+    <link rel="icon" href="icon.svg" />
+    <link
+      rel="preload"
+      href="fonts/sora/sora-normal-100-800-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/hanken-grotesk/hanken-grotesk-normal-100-900-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style id="ui-page-styles">
+      @@STYLES@@;
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#measurements">Skip to the measurements</a>
+    <main id="ui-content">
+      <div class="wrap">
+        <nav aria-label="Main navigation">
+          <a class="brand" href="#top"
+            ><svg viewBox="0 0 64 64" aria-hidden="true">
+              <circle
+                cx="32"
+                cy="32"
+                r="22"
+                fill="none"
+                stroke="#526d83"
+                stroke-width="7"
+              />
+              <path d="M13 45L51 19" stroke="#875329" stroke-width="5" /></svg
+            >Consistency Microscope</a
+          >
+          <div>
+            <a href="#measurements">Measurements</a
+            ><a href="#response-desk">Response wheel</a
+            ><a href="#calculator">Try the calibrator</a
+            ><button id="theme-toggle" type="button" aria-pressed="false">
+              Dark theme
+            </button>
+          </div>
+        </nav>
+        <section class="hero" id="top" aria-labelledby="hero-title">
+          <div>
+            <p class="quiet">A study of perceived LLM consistency</p>
+            <h1 id="hero-title">Agreement needs a second look.</h1>
+            <p>
+              Can less disputed ratings improve a consistency estimate? A fixed
+              test on 1,000 released responses found a small gain, but it missed
+              the improvement target.
+            </p>
+            <a class="primary" href="#measurements">Inspect the measurements</a>
+            <p class="caption">
+              Based on Wu, Lin, Akgul and Bauer’s EMNLP 2025 paper. Independent
+              numerical reanalysis and extension.
+            </p>
+          </div>
+          <figure>
+            <svg
+              viewBox="0 0 540 490"
+              role="img"
+              aria-label="An optical alignment metaphor for comparing saved similarity with perceived consistency"
+            >
+              <circle
+                cx="270"
+                cy="235"
+                r="190"
+                fill="none"
+                stroke="#bcc9d0"
+                stroke-width="2"
+              />
+              <circle
+                cx="270"
+                cy="235"
+                r="161"
+                fill="none"
+                stroke="#526d83"
+                stroke-width="25"
+              />
+              <circle
+                cx="270"
+                cy="235"
+                r="119"
+                fill="none"
+                stroke="#bcc9d0"
+                stroke-width="1"
+              />
+              <path d="M90 358L450 112" stroke="#875329" stroke-width="4" />
+              <path
+                d="M82 240H458M270 48V422"
+                stroke="#bcc9d0"
+                stroke-width="1"
+              />
+              <g fill="#526d83">
+                <circle cx="177" cy="281" r="8" />
+                <circle cx="217" cy="288" r="7" />
+                <circle cx="255" cy="218" r="9" />
+                <circle cx="301" cy="217" r="6" />
+                <circle cx="355" cy="177" r="9" />
+              </g>
+              <g fill="#875329">
+                <circle cx="177" cy="298" r="5" />
+                <circle cx="217" cy="271" r="5" />
+                <circle cx="255" cy="245" r="5" />
+                <circle cx="301" cy="214" r="5" />
+                <circle cx="355" cy="177" r="5" />
+              </g>
+            </svg>
+            <div class="lens-label">
+              <span>Raw similarity<br /><strong>0.1099</strong> MAE</span
+              ><span
+                >Proposed calibration<br /><strong>0.0771</strong> MAE</span
+              >
+            </div>
+            <figcaption class="caption">
+              Aggregate measured errors. The lens drawing is illustrative; the
+              strongest control below is ordinary ridge.
+            </figcaption>
+          </figure>
+        </section>
+        <section class="section" aria-labelledby="finding-title">
+          <div class="split">
+            <div>
+              <p class="quiet">The fixed comparison</p>
+              <h2 id="finding-title">
+                The extra weighting did not earn its place.
+              </h2>
+              <p>
+                Ordinary ridge already captures most of the calibration gain.
+                Weighting by rating dispersion improves error by 0.000814, below
+                the fixed 0.01 target.
+              </p>
+              <div class="result-note">
+                <strong>−0.00115 to +0.00234</strong>
+                <p>
+                  95% paired prompt-bootstrap interval for gain against the
+                  strongest of seven controls.
+                </p>
+                <p class="caption">
+                  The interval crosses zero. All six model/dataset guardrails
+                  pass; the primary criterion still fails.
+                </p>
+              </div>
+            </div>
+            <div>
+              <h3>Held-out absolute error</h3>
+              <p class="caption">
+                Lower is better. Every rule uses the same 100 prompt groups.
+              </p>
+              <div
+                id="method-bars"
+                role="figure"
+                aria-label="Eight method errors"
+              ></div>
+              <details>
+                <summary>Read every method and endpoint</summary>
+                <div
+                  class="table-scroll"
+                  role="region"
+                  aria-label="Complete method results"
+                  tabindex="0"
+                >
+                  <table>
+                    <caption>
+                      Saved grouped-fold results
+                    </caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Rule</th>
+                        <th scope="col">MAE</th>
+                        <th scope="col">MSE</th>
+                        <th scope="col">Response rank correlation</th>
+                        <th scope="col">Prompt rank correlation</th>
+                      </tr>
+                    </thead>
+                    <tbody id="method-table"></tbody>
+                  </table>
+                </div>
+              </details>
+            </div>
+          </div>
+        </section>
+        <section
+          class="section"
+          id="measurements"
+          aria-labelledby="measurement-title"
+        >
+          <p class="quiet">Application: inspect the calibration</p>
+          <h2 id="measurement-title" tabindex="-1">
+            Move the same responses through the lens.
+          </h2>
+          <p>
+            Each dot is one saved response summary. The horizontal axis is
+            reconstructed perceived consistency; the vertical axis switches
+            between raw USE and a selected held-out estimate.
+          </p>
+          <div id="load-error" class="error" hidden>
+            <p>
+              The saved measurements could not load. The headline finding
+              remains available.
+            </p>
+            <button id="retry-data" type="button">Retry measurements</button>
+          </div>
+          <fieldset id="study-controls" disabled>
+            <legend>Estimation rule</legend>
+            <div id="method-buttons" class="pillset"></div>
+            <div class="controls">
+              <label for="fold">Held-out fold</label
+              ><select id="fold">
+                <option value="all">All ten folds</option></select
+              ><label for="cell">Model and dataset</label
+              ><select id="cell">
+                <option value="all">All six groups</option></select
+              ><button id="view-raw" type="button" aria-pressed="true">
+                Raw similarity</button
+              ><button id="view-calibrated" type="button" aria-pressed="false">
+                Selected estimate
+              </button>
+            </div>
+            <div class="controls">
+              <button id="play" type="button">Play alignment</button
+              ><button id="pause" type="button" disabled>Pause</button
+              ><button id="reset" type="button">Reset view</button
+              ><button id="next-fold" type="button">Next fold</button>
+            </div>
+          </fieldset>
+          <p id="motion-status" role="status">
+            Loading the saved measurements…
+          </p>
+          <div class="chart-area">
+            <div class="summary-line">
+              <span id="point-count">1,000 response summaries</span
+              ><span id="chart-error" class="readout"></span>
+            </div>
+            <svg
+              id="scatter"
+              viewBox="0 0 900 600"
+              role="img"
+              aria-label="Saved response calibration scatter plot"
+            ></svg>
+            <p class="caption">
+              Diagonal: estimate equals reconstructed judgment. Dot movement
+              explains the saved comparison; it is not model inference or
+              measured latency.
+            </p>
+            <label for="inspect-point">Inspect a response in this view</label
+            ><input
+              id="inspect-point"
+              type="range"
+              min="0"
+              max="999"
+              value="0"
+              disabled
+            />
+            <p id="point-detail" role="status"></p>
+          </div>
+          <details>
+            <summary>Read the displayed points as numbers</summary>
+            <div
+              class="table-scroll"
+              role="region"
+              aria-label="Displayed response measurements"
+              tabindex="0"
+            >
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Response ID</th>
+                    <th scope="col">Fold</th>
+                    <th scope="col">Judgment</th>
+                    <th scope="col">Raw USE</th>
+                    <th scope="col">Selected estimate</th>
+                  </tr>
+                </thead>
+                <tbody id="point-table"></tbody>
+              </table>
+            </div>
+            <div class="controls">
+              <button id="table-previous" type="button" disabled>
+                Previous response page</button
+              ><button id="table-next" type="button">Next response page</button>
+              <p id="table-page" role="status"></p>
+            </div>
+          </details>
+        </section>
+        <section
+          class="section"
+          id="response-desk"
+          aria-labelledby="response-title"
+        >
+          <p class="quiet">Application: inspect the aggregation</p>
+          <h2 id="response-title">Ten responses. Forty-five comparisons.</h2>
+          <p>
+            Choose a released prompt ID to inspect its complete pair graph.
+            Original prompt and response text stays private. The edges encode
+            reconstructed perceived similarity, including the paper’s
+            identical-string assumption.
+          </p>
+          <div class="case-desk">
+            <div>
+              <div class="search-wrap">
+                <label for="group-search">Find a prompt group</label
+                ><input
+                  id="group-search"
+                  type="search"
+                  placeholder="Model or numeric group ID"
+                  disabled
+                />
+              </div>
+              <div
+                id="group-list"
+                class="case-list"
+                role="group"
+                aria-label="Prompt groups"
+              ></div>
+              <div id="empty-groups" hidden>
+                <p>No group matches this search.</p>
+                <button id="clear-search" type="button">Clear search</button>
+              </div>
+              <p id="group-count" class="caption" role="status"></p>
+            </div>
+            <div>
+              <h3 id="group-heading">Saved response wheel</h3>
+              <p id="group-warning" class="caption"></p>
+              <div class="wheel-layout">
+                <svg
+                  id="wheel"
+                  viewBox="0 0 500 500"
+                  role="img"
+                  aria-label="Ten-response similarity graph"
+                ></svg>
+                <div class="stat-list">
+                  <div>
+                    <span>Mean reconstructed consistency</span
+                    ><strong id="group-target"></strong>
+                  </div>
+                  <div>
+                    <span>Mean selected estimate</span
+                    ><strong id="group-estimate"></strong>
+                  </div>
+                  <div>
+                    <span>Assumed identical-string edges</span
+                    ><strong id="group-assumed"></strong>
+                  </div>
+                  <button id="use-group-fold" type="button">
+                    Inspect this held-out fold
+                  </button>
+                </div>
+              </div>
+              <details>
+                <summary>Read all forty-five edges</summary>
+                <div
+                  class="table-scroll"
+                  role="region"
+                  aria-label="Selected group pair similarities"
+                  tabindex="0"
+                >
+                  <table>
+                    <thead>
+                      <tr>
+                        <th scope="col">Response pair</th>
+                        <th scope="col">Similarity</th>
+                        <th scope="col">Label source</th>
+                      </tr>
+                    </thead>
+                    <tbody id="edge-table"></tbody>
+                  </table>
+                </div>
+              </details>
+            </div>
+          </div>
+        </section>
+        <section
+          class="section"
+          id="calculator"
+          aria-labelledby="calculator-title"
+        >
+          <div class="split">
+            <div>
+              <p class="quiet">Application: a training-only calculator</p>
+              <h2 id="calculator-title">Try a new score combination.</h2>
+              <p>
+                These reader-authored inputs pass through one saved
+                dispersion-weighted fit. It uses only that fold’s training
+                coefficients. No new human judgment or language model is called.
+              </p>
+              <p class="caption">
+                Each similarity slider represents a response’s mean over nine
+                peers. The entropy input retains the release’s numerical scale;
+                the output estimates perceived consistency, never factual
+                correctness.
+              </p>
+              <details>
+                <summary>What can this calculator establish?</summary>
+                <p>
+                  It makes the fitted mapping inspectable. It does not validate
+                  a new model, predict a correct answer, or guarantee behavior
+                  outside the observed feature range. Slider defaults are
+                  authored examples, not extra study results.
+                </p>
+              </details>
+            </div>
+            <div class="calculator">
+              <fieldset id="calculator-controls" disabled>
+                <legend>Reader-authored feature values</legend>
+                <div class="form-grid">
+                  <label
+                    >USE
+                    <input
+                      id="input-use"
+                      type="range"
+                      min="0"
+                      max="1"
+                      step="0.01"
+                      value="0.7"
+                    /><output id="value-use">0.70</output></label
+                  ><label
+                    >BERT
+                    <input
+                      id="input-bert"
+                      type="range"
+                      min="0"
+                      max="1"
+                      step="0.01"
+                      value="0.7"
+                    /><output id="value-bert">0.70</output></label
+                  ><label
+                    >BLEU
+                    <input
+                      id="input-bleu"
+                      type="range"
+                      min="0"
+                      max="1"
+                      step="0.01"
+                      value="0.4"
+                    /><output id="value-bleu">0.40</output></label
+                  ><label
+                    >ROUGE-L
+                    <input
+                      id="input-rouge"
+                      type="range"
+                      min="0"
+                      max="1"
+                      step="0.01"
+                      value="0.5"
+                    /><output id="value-rouge">0.50</output></label
+                  ><label
+                    >Saved entropy scale
+                    <input
+                      id="input-entropy"
+                      type="range"
+                      min="0"
+                      max="3"
+                      step="0.01"
+                      value="0.4"
+                    /><output id="value-entropy">0.40</output></label
+                  ><label
+                    >Training fold
+                    <select id="calculator-fold"></select></label
+                  ><label
+                    >Model/dataset
+                    <select id="calculator-cell"></select
+                  ></label>
+                </div>
+                <button id="reset-calculator" type="button">
+                  Reset example inputs
+                </button>
+              </fieldset>
+              <p class="boundary">Estimated perceived consistency</p>
+              <output id="calculator-output" aria-live="polite"
+                >Awaiting saved fit</output
+              >
+              <p id="calculator-note" class="caption"></p>
+            </div>
+          </div>
+        </section>
+        <section class="section" aria-labelledby="truth-title">
+          <p class="quiet">A separately authored explanation</p>
+          <h2 id="truth-title">Repeated answers can still be wrong.</h2>
+          <div
+            id="example-buttons"
+            class="pillset"
+            role="group"
+            aria-label="Authored agreement examples"
+          >
+            <button type="button" data-example="wrong" aria-pressed="true">
+              Agree and wrong</button
+            ><button
+              type="button"
+              data-example="paraphrase"
+              aria-pressed="false"
+            >
+              Agree in different words</button
+            ><button type="button" data-example="conflict" aria-pressed="false">
+              Disagree
+            </button>
+          </div>
+          <div id="example-claims" class="example-claims"></div>
+          <p id="example-note"></p>
+          <p class="caption">
+            Authored teaching examples. No saved metric, model run or human
+            rating is claimed for them.
+          </p>
+        </section>
+        <section class="section" aria-labelledby="scope-title">
+          <h2 id="scope-title">What the evidence covers</h2>
+          <div class="split">
+            <div>
+              <details>
+                <summary>Read the source and reconstruction boundaries</summary>
+                <p>
+                  The central EMNLP paper and all six figures were read. The
+                  selected released code and complete CSV/JSON inputs were
+                  inspected without executing the author scripts. The advertised
+                  logits directory is absent, so the 16-logit ensemble is
+                  outside this reproduction.
+                </p>
+                <p>
+                  Five preserved intake attempts resolved normalized rating
+                  levels, nonconsecutive response IDs, double-escaped HTML and a
+                  conflicting Mistral prompt ID. Forty-five rating groups have
+                  fewer than five observations. The owned trim requires three
+                  and removes one extreme on each side. The source ledger
+                  retains every difference.
+                </p>
+              </details>
+              <details>
+                <summary>Read the fixed evaluation</summary>
+                <p>
+                  Ten prospective folds keep all ten responses of each
+                  model/prompt group together. The proposal and seven controls
+                  produce 8,000 held-out predictions. All training means, scales
+                  and weights use training data only. A separate scalar checker
+                  reconstructs every fit and all 2,000 prompt-bootstrap draws.
+                  No post-outcome tuning.
+                </p>
+                <p>
+                  The interval describes a finite released collection with
+                  dependent judgments. A conflicting prompt-text record limits
+                  semantic-identity claims. Assumed identical edges can favor
+                  low-dispersion weights. The failed primary remains the
+                  conclusion.
+                </p>
+              </details>
+              <details>
+                <summary>Read saved-metric correlations</summary>
+                <div
+                  class="table-scroll"
+                  role="region"
+                  aria-label="Released score correlations"
+                  tabindex="0"
+                >
+                  <table>
+                    <thead>
+                      <tr>
+                        <th scope="col">Channel</th>
+                        <th scope="col">Pairs</th>
+                        <th scope="col">Responses</th>
+                        <th scope="col">Prompts</th>
+                      </tr>
+                    </thead>
+                    <tbody id="baseline-table"></tbody>
+                  </table>
+                </div>
+                <p id="entropy-correlation"></p>
+              </details>
+            </div>
+            <div>
+              <h3>Inspect the work</h3>
+              <p>
+                <a href="https://aclanthology.org/2025.emnlp-main.1554/"
+                  >Central paper</a
+                >
+              </p>
+              <p>
+                <a
+                  href="https://github.com/Harsh23Kashyap/consistency-microscope"
+                  >Code, protocol and findings</a
+                >
+              </p>
+              <p>
+                <a
+                  href="https://github.com/Harsh23Kashyap/consistency-microscope/blob/main/SOURCE_COVERAGE.md"
+                  >Complete reading and exclusion ledger</a
+                >
+              </p>
+              <p class="caption">
+                The released survey is anonymized but participant-linked. No
+                participant record, prompt, response text, manuscript or
+                unlicensed upstream program is bundled in this interface.
+              </p>
+            </div>
+          </div>
+        </section>
+        <footer>
+          <p>Built by Harsh Kashyap with Codex assistance.</p>
+          <p>
+            Original analysis and figures. Sora and Hanken Grotesk fonts under
+            the SIL Open Font License.
+          </p>
+        </footer>
+      </div>
+    </main>
+    @@EDITOR@@
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
