@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "elapsed_seconds": 0.6052108750009211,
+  "finished_utc": "2026-11-28T19:14:45.538435+00:00",
+  "fit_tasks_entered": 80,
+  "gate": {
+    "environment": {
+      "numpy": "2.4.6",
+      "python": "3.11.14",
+      "scipy": "1.16.3"
+    },
+    "files": 32,
+    "manifest_sha256": "977648e6269aa922cc4763c214f66e6c8672e4e8c3601dbddb4cd7cd85a280c5",
+    "output_absence_checked": true,
+    "passed": true
+  },
+  "new_model_calls": 0,
+  "numpy_solve_calls": 40,
+  "predictions": 8000,
+  "started_utc": "2026-11-28T19:14:44.933212+00:00"
+}

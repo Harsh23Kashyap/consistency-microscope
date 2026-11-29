@@ -1,0 +1,47 @@
+{
+  "baseline_channels": 6,
+  "bootstrap_draws": 2000,
+  "checked_utc": "2026-11-28T19:14:53.805299+00:00",
+  "freeze": {
+    "environment": {
+      "numpy": "2.4.6",
+      "python": "3.11.14",
+      "scipy": "1.16.3"
+    },
+    "files": 32,
+    "manifest_sha256": "977648e6269aa922cc4763c214f66e6c8672e4e8c3601dbddb4cd7cd85a280c5",
+    "output_absence_checked": false,
+    "passed": true
+  },
+  "independent_fit_receipts": 80,
+  "inputs": {
+    "bootstrap_draws": 2000,
+    "fitting_calls": 0,
+    "fold_groups": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "new_model_calls": 0,
+    "pairs": 4500,
+    "passed": true,
+    "prompt_text_conflicts": [
+      "mistral/109"
+    ],
+    "released_groups": 100,
+    "responses": 1000,
+    "source_files": 10
+  },
+  "new_model_calls": 0,
+  "passed": true,
+  "predictions": 8000,
+  "primary_sha256": "4cd739e1bc45c8805c1fcecb9e2dd884d0aae1bc9e772b0b1cdc818dfc983d35",
+  "scalar_linear_solves": 40
+}

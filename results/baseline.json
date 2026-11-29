@@ -1,0 +1,34 @@
+{
+  "one_minus_entropy_prompt_spearman": 0.7269201523122231,
+  "pairs": 4500,
+  "prompts": 100,
+  "responses": 1000,
+  "saved_similarity": {
+    "bert_score": {
+      "pair_spearman": 0.713926266193842,
+      "prompt_spearman": 0.7339504638918294,
+      "response_spearman": 0.743991472377979
+    },
+    "bleu_score": {
+      "pair_spearman": 0.7455179818997465,
+      "prompt_spearman": 0.8087702284156084,
+      "response_spearman": 0.7925262695422587
+    },
+    "rouge2": {
+      "pair_spearman": 0.7478504290709908,
+      "prompt_spearman": 0.7960991450368191,
+      "response_spearman": 0.7898729136697318
+    },
+    "rougeL": {
+      "pair_spearman": 0.7364084594537308,
+      "prompt_spearman": 0.7537755725596555,
+      "response_spearman": 0.7649958781105424
+    },
+    "use_score": {
+      "pair_spearman": 0.7537159848302242,
+      "prompt_spearman": 0.8132111521508519,
+      "response_spearman": 0.800273218812954
+    }
+  },
+  "scope": "Released-score reanalysis; no logits ensemble or new human/model experiment"
+}
