@@ -1,0 +1,20 @@
+{
+  "files": {
+    "404.html": "c09bb8dbf21df557394d619cfe3de6403acd7d8ee772c5bff5af37113fb78067",
+    "app.js": "a895f3ce7f191b0b60d8275b4bd06d35f9f4894101d34c13bbd2913452bdb0aa",
+    "data.json": "92684c71aa03a4823a13e6e495eabdfc220e2ba7e249959ef9ba3abfd87d346c",
+    "fonts/hanken-grotesk/OFL.txt": "e02ccb89a86839b22feff7872ff5cc355cc0f58318d29eee20e2cf83a612f16d",
+    "fonts/hanken-grotesk/SOURCE.txt": "8a11ec34b8eee4924fd8c8f03f67fc6f2faa96470f89b49aaf6cb8fbfc0593df",
+    "fonts/hanken-grotesk/font-face.css": "903bbcfd03e0735b4eacc3291287f30c20b67def0111d39a056016bd921c9091",
+    "fonts/hanken-grotesk/hanken-grotesk-italic-100-900-latin.woff2": "99721f51a4d5925d9d08021fb5575ef017fa18a40578ca897485808ce68bc19a",
+    "fonts/hanken-grotesk/hanken-grotesk-normal-100-900-latin.woff2": "1f21c6eaa0000f3329cfcfac966b43d5bebf5aa610303e33294ac31bc6f4bb59",
+    "fonts/sora/OFL.txt": "ba0b9729c9428ba79a0459ab8ec575791b51509dbec213e383d0316d37fec299",
+    "fonts/sora/SOURCE.txt": "1758296360fb105ebe6a50736ee2d992aaa5e5ec44ff1cdf35d198d999e2fde1",
+    "fonts/sora/font-face.css": "46c6801afbebf6eb66cd2ce2c02686f01f02b0415829a4e0a66b52a44d2a2005",
+    "fonts/sora/sora-normal-100-800-latin.woff2": "d2909123a6a8ed2f928055f002c32f63ee93496b470c1a344873f955111fca53",
+    "icon.svg": "693b34d85966f445c721cc54ca19a03218faa872e112db3b6828c5a53225eb6b",
+    "index.html": "b0e270813e88b68f759f7b68393d292582f0173eb9e26534a98b104de003a34a",
+    "model.mjs": "df740d570aaca9bb0cb3ad9c604ed95560aca495bb90dba92dd42266325dfb10",
+    "style.css": "73c2cd48479378fed928251cdd30ad808a011a12435e04493994d5498ab2b81b"
+  }
+}

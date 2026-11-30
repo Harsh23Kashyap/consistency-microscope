@@ -1,0 +1,281 @@
+{
+  "baseline": "71e74731053ba208ce35e2e9c86fd050424d15da",
+  "files": [
+    {
+      "path": ".github/workflows/pages.yml",
+      "sha256": "14127a2fdd873b1920681981bc81b8b24632a6bbfa1c2784b3d839933283f9f4"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "f48d349dd2d4773fbdf846d7d801ce139a0f63498d2fa8d06e75efff38fb1a61"
+    },
+    {
+      "path": "AMENDMENTS.md",
+      "sha256": "1ed361417f6be2b0e3dc06c333e4ab5732aa88c2edd19beaa697d0b98fb0368c"
+    },
+    {
+      "path": "EXECUTION.md",
+      "sha256": "86492d8c203a9f0d92cf41b6189dc164a5835f07a2e7ad51fcb6c09d10c40676"
+    },
+    {
+      "path": "FINDINGS.md",
+      "sha256": "4c0e177c6dc6bfb01dbf941292595a81a3c4918f229b07528ffb783795f8f2a4"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "bd954687179fe6089d2bfb70b961e257a5e3d08c612a74b4238340996846700b"
+    },
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "9649bed181f6d168968e2a5ebaabf7ff4d4a1aa840cf04d00f1d6886f5dbf176"
+    },
+    {
+      "path": "QUALITY.md",
+      "sha256": "c2e894d4f3800987c5f5ffd3fa73e0acf2cb81a0b25e60254bf1db42480aaf71"
+    },
+    {
+      "path": "README.md",
+      "sha256": "5f678f75026261c15f89a722a7b9335c09868414c37c835acf8afe903d222869"
+    },
+    {
+      "path": "SOURCE_COVERAGE.md",
+      "sha256": "a2990f81e9bb97c2249d6010c5d599bcfa7d60754d8e5f39399570edfa0bb8b0"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "4fc95c57de5aa77e889e32353bf4c6af96374e98eb08114b850eda7607166177"
+    },
+    {
+      "path": "freeze.json",
+      "sha256": "977648e6269aa922cc4763c214f66e6c8672e4e8c3601dbddb4cd7cd85a280c5"
+    },
+    {
+      "path": "inputs/bootstrap.json",
+      "sha256": "5cf134dc238793f2cc97f217ced55947713eedc1850484794e1d0b3dad0ac631"
+    },
+    {
+      "path": "inputs/config.json",
+      "sha256": "1b448d19ffd5c91688c0fe629ca728e381c0d208a6c33086885f09403880906d"
+    },
+    {
+      "path": "inputs/environment.json",
+      "sha256": "a7def5e30de8cac79c7ddc67d3ba2c104704c7e1fc7e286d60d4cefebe2f3256"
+    },
+    {
+      "path": "inputs/folds.json",
+      "sha256": "b5ed76f7b7684a6cdc023f2360fe9a6e985cd57947d7a82b5a442b456d8b12c2"
+    },
+    {
+      "path": "inputs/groups.json",
+      "sha256": "2ef72b92aef142de566a59b24cbd811d312698c7378229d1882a67a7e190c3fd"
+    },
+    {
+      "path": "inputs/pairs.json",
+      "sha256": "6d1bc1f028d1c5c488a39c1ec945f9e3f5fddf0f4b90d72fe1fd4efba431c8af"
+    },
+    {
+      "path": "inputs/released_discrepancies.json",
+      "sha256": "c37f257e2db4ff85fe574f25212f241f2367a06402ccab8294ad45cce3359bdd"
+    },
+    {
+      "path": "inputs/rows.json",
+      "sha256": "9d4dde22fdce1e26ffab48b139f526cd1bc784712b8a14485be0a3bea7bf9dce"
+    },
+    {
+      "path": "inputs/source.json",
+      "sha256": "dd76f124a233f05a5f8511201ac05f93dbb8e3093496d47618afc6cfb1585e4c"
+    },
+    {
+      "path": "requirements-ci.txt",
+      "sha256": "ee749e63115c379e424ed473abcb3302b69ed29b078bda645d0118b2a02d7e55"
+    },
+    {
+      "path": "requirements.lock",
+      "sha256": "abaa4f4f418884388ac3c5a6a1dfb641c5ce6c3b46225347e05939cab643a700"
+    },
+    {
+      "path": "results/baseline.json",
+      "sha256": "2758a084186a9251cee58cf673f00a66c0c37da0f24ca5e6a0568ab54f4a3ed4"
+    },
+    {
+      "path": "results/execution.json",
+      "sha256": "4e9aefcdd7438e73733bb201060ea36c29950d6283f082ff063977588a75918b"
+    },
+    {
+      "path": "results/fits.jsonl",
+      "sha256": "0758029454a66213b5f905c245b2bb9ebf88a407933b84a16952b6587705bfde"
+    },
+    {
+      "path": "results/predictions.jsonl",
+      "sha256": "62aed245b8468fe2e0c046e9ecf18203133591c4eac7642eef64d5464488cdce"
+    },
+    {
+      "path": "results/primary.json",
+      "sha256": "4cd739e1bc45c8805c1fcecb9e2dd884d0aae1bc9e772b0b1cdc818dfc983d35"
+    },
+    {
+      "path": "results/validation.json",
+      "sha256": "0a86fe874b7fad9123cc23a70f4df133f9f07d7d64c4f51df34a78e911b66cd0"
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/check_inputs.py",
+      "sha256": "b20d3d7a07abf35af8ba9872218648921010519d80fca61fdb0c68010fedd19f"
+    },
+    {
+      "path": "scripts/check_results.py",
+      "sha256": "9aaf61b4300d248bf928ab8809c27ecd54714809047a443c2fa0db6c238b43ee"
+    },
+    {
+      "path": "scripts/fit_oracle.py",
+      "sha256": "cbc1e81a7278b28ed58da61009b945486c6e4de74dcb1f4bb7cee31b0c3a60ce"
+    },
+    {
+      "path": "scripts/input_oracle.py",
+      "sha256": "052eb62f3b84d7eb4c64c4c6227a268c8b866b46ef20250218cea30e3c5f87b1"
+    },
+    {
+      "path": "scripts/prepare.py",
+      "sha256": "536953ee55915a6552f9d47203f10778a1883b6f8cf8c6be35f7c54853019c6a"
+    },
+    {
+      "path": "scripts/result_oracle.py",
+      "sha256": "261f0109dbb40f7dd1740d10066baa43ab4cef785e17054074918e3010ce4c56"
+    },
+    {
+      "path": "scripts/run.py",
+      "sha256": "8c6f0b14e0be2789616f9326ca06fdd8221264aa8181cd9f640c381a15d11805"
+    },
+    {
+      "path": "scripts/seal.py",
+      "sha256": "1194e406e49fde59c00f1c093e3db0e27506560a7a05b92077ebda2a013b6b5f"
+    },
+    {
+      "path": "src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/baseline.py",
+      "sha256": "ea0d766dec27dcf9145a9c18310406435c753c075a91df1329167f315abcd4d8"
+    },
+    {
+      "path": "src/calibrate.py",
+      "sha256": "2acfa82ad2cc2cb416469c54c4a8a2962f25c802c757cd162fbda92af8a921cd"
+    },
+    {
+      "path": "src/evidence.py",
+      "sha256": "6abe6fb32f8664820046a3b3cf5d0d93ea044fb5522fcba126cf0001c507efa1"
+    },
+    {
+      "path": "src/measure.py",
+      "sha256": "d44aa90487f0e920f429673e4e09245f6577ab0b6455109083725dd4f6d3841e"
+    },
+    {
+      "path": "src/source.py",
+      "sha256": "74f5bded04af811ed9f749342b32ebc7e7db900050c1865f88e1a2674f1f0230"
+    },
+    {
+      "path": "tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/test_calibration.py",
+      "sha256": "7a92cff6e6de2f55e90027e968850b8c9327bfbc0369b7eb024d65c7d505576a"
+    },
+    {
+      "path": "tests/test_execution.py",
+      "sha256": "7ebc3e2c7151a25c9dda5f8590e0add30763fc9b774a5e5dca45aa51baf847ee"
+    },
+    {
+      "path": "tests/test_oracle.py",
+      "sha256": "ceda43dd83d751273204a2ffea5709e7d50caf8cae61dbf0c887bb53958d71da"
+    },
+    {
+      "path": "website/ASSETS.md",
+      "sha256": "7fbb5c2b8891173536111c52605cc2aaf1ed78f037ae455c12c63a7e7bcb1b46"
+    },
+    {
+      "path": "website/UI-REVIEW.md",
+      "sha256": "24c7cd38d2d6953b70dc6efc34bfbdcd4a8dae212364ec09ed7a26b9031111ef"
+    },
+    {
+      "path": "website/UI-SPEC.md",
+      "sha256": "6e96efdd0923ac7343a6bbd57bd6294587b4342a343c43860110af6c6db26418"
+    },
+    {
+      "path": "website/app.js",
+      "sha256": "a895f3ce7f191b0b60d8275b4bd06d35f9f4894101d34c13bbd2913452bdb0aa"
+    },
+    {
+      "path": "website/audit_saved.py",
+      "sha256": "6602c9200e2d1cb4dc3f0cbf96407a40f1a07ad29fcff0c53f3e8ac145c7682e"
+    },
+    {
+      "path": "website/build.py",
+      "sha256": "f0a397fcf9f89f06bdc96ebc1c5c874b9d4210fec750552a9192fefed5236cf1"
+    },
+    {
+      "path": "website/check.mjs",
+      "sha256": "33db3c842f5b3e2ac97e135e6de7371bc64582cd3be6ae632d491dcf485e482b"
+    },
+    {
+      "path": "website/editor.html",
+      "sha256": "fc97460c04bcf712968a892b08cf089f2f9f48e9a012531c432c03070bf95cc4"
+    },
+    {
+      "path": "website/fonts/hanken-grotesk/OFL.txt",
+      "sha256": "e02ccb89a86839b22feff7872ff5cc355cc0f58318d29eee20e2cf83a612f16d"
+    },
+    {
+      "path": "website/fonts/hanken-grotesk/SOURCE.txt",
+      "sha256": "8a11ec34b8eee4924fd8c8f03f67fc6f2faa96470f89b49aaf6cb8fbfc0593df"
+    },
+    {
+      "path": "website/fonts/hanken-grotesk/font-face.css",
+      "sha256": "903bbcfd03e0735b4eacc3291287f30c20b67def0111d39a056016bd921c9091"
+    },
+    {
+      "path": "website/fonts/hanken-grotesk/hanken-grotesk-italic-100-900-latin.woff2",
+      "sha256": "99721f51a4d5925d9d08021fb5575ef017fa18a40578ca897485808ce68bc19a"
+    },
+    {
+      "path": "website/fonts/hanken-grotesk/hanken-grotesk-normal-100-900-latin.woff2",
+      "sha256": "1f21c6eaa0000f3329cfcfac966b43d5bebf5aa610303e33294ac31bc6f4bb59"
+    },
+    {
+      "path": "website/fonts/sora/OFL.txt",
+      "sha256": "ba0b9729c9428ba79a0459ab8ec575791b51509dbec213e383d0316d37fec299"
+    },
+    {
+      "path": "website/fonts/sora/SOURCE.txt",
+      "sha256": "1758296360fb105ebe6a50736ee2d992aaa5e5ec44ff1cdf35d198d999e2fde1"
+    },
+    {
+      "path": "website/fonts/sora/font-face.css",
+      "sha256": "46c6801afbebf6eb66cd2ce2c02686f01f02b0415829a4e0a66b52a44d2a2005"
+    },
+    {
+      "path": "website/fonts/sora/sora-normal-100-800-latin.woff2",
+      "sha256": "d2909123a6a8ed2f928055f002c32f63ee93496b470c1a344873f955111fca53"
+    },
+    {
+      "path": "website/icon.svg",
+      "sha256": "693b34d85966f445c721cc54ca19a03218faa872e112db3b6828c5a53225eb6b"
+    },
+    {
+      "path": "website/model.mjs",
+      "sha256": "df740d570aaca9bb0cb3ad9c604ed95560aca495bb90dba92dd42266325dfb10"
+    },
+    {
+      "path": "website/style.css",
+      "sha256": "73c2cd48479378fed928251cdd30ad808a011a12435e04493994d5498ab2b81b"
+    },
+    {
+      "path": "website/template.html",
+      "sha256": "c5e418dab0d7f229a57859164a70849edada8fad680e2f1d52153d5ed02d1b64"
+    }
+  ]
+}
