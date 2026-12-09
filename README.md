@@ -34,4 +34,4 @@ The interface exposes saved raw-versus-calibrated measurements, complete respons
 
 The study estimates perceived consistency. It does not establish answer correctness, reproduce the original participant study or reconstruct the unavailable 16-logit ensemble. Presentation-normalized joins, low-count ratings and the conflicting Mistral prompt ID are retained in the source/amendment records. No positive secondary result replaces the failed primary.
 
-Built by Harsh Kashyap with Codex assistance. See [third-party notices](THIRD_PARTY_NOTICES.md) for source and font boundaries.
+Built by Harsh Kashyap. See [third-party notices](THIRD_PARTY_NOTICES.md) for source and font boundaries.
