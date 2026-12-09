@@ -1,0 +1,22 @@
+{
+  "baseline": "1f00f5104ed891cc7441898ce99bb9bd9c9ac4b4",
+  "workflow": ".github/workflows/presentation-refresh.yml",
+  "files": {
+    "README.md": {
+      "before": "5f678f75026261c15f89a722a7b9335c09868414c37c835acf8afe903d222869",
+      "after": "9b74d3e00720b93fb0d9f345951f7a78525b7258884fa02ba31e1e2ebc53ad24"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "before": "4fc95c57de5aa77e889e32353bf4c6af96374e98eb08114b850eda7607166177",
+      "after": "a41d42b2d3d3afa4d9f8c4f8a6e9d89a6f61f11cd454171eb307ec3288095fa3"
+    },
+    "ui-src/template.html": {
+      "before": "834c35115aa72b94b2c0b85064f06bb4f18bd1c193ed029cc2675d5418b34189",
+      "after": "7096ea63668f35ea47f4cbff7eaa8601afb61c98ab031cd2716ad3eddbd1e8e9"
+    },
+    "website/template.html": {
+      "before": "c5e418dab0d7f229a57859164a70849edada8fad680e2f1d52153d5ed02d1b64",
+      "after": "d6ecb44cc3b7b4fdf33629a7b755f4e0c1e80fdff22fbcba83aaf5dd210db55f"
+    }
+  }
+}
