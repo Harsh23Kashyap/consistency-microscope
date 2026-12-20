@@ -132,6 +132,7 @@ def main():
     changes=[]
     for path in sorted(root.rglob('*.html')):
         old=path.read_text();new=CopyEditor(old).edited()
+        new=new.replace('<h1>0.0008 gained.<br>The target failed.</h1>', '<h1>A 0.0008 gain missed the target.</h1>')
         if path.name == "index.html": new=visible_focus(new)
         if new!=old:
             changes.append({'path':str(path.relative_to(root)),'before':digest(path),'after':hashlib.sha256(new.encode()).hexdigest()})
