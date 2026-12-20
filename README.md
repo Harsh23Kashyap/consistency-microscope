@@ -12,6 +12,9 @@ Read [FINDINGS.md](FINDINGS.md), [PROTOCOL.md](PROTOCOL.md), [EXECUTION.md](EXEC
 
 Use Python 3.11.14 with the pinned numerical packages:
 
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+
 ```sh
 python3.11 -m venv .venv
 .venv/bin/python -m pip install -r requirements.lock
